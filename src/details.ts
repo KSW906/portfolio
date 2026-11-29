@@ -301,6 +301,6 @@ export const details: Record<string, Detail> = {
     role: ["원가 자료 정리와 단위당 원가 계산"],
     points: [],
     gallery: pages("cost", [2, 3]),
-    files: [{ label: "원가회계 보고서", href: doc("cost") }]
+    files: [{ label: "원가회계 보고서", href: doc("cost"), note: "다른 학생 이름과 학번은 가렸습니다" }]
   }
 };

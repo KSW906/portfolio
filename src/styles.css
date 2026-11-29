@@ -334,7 +334,9 @@ h3 { font-size: 22px; line-height: 1.4; letter-spacing: -0.03em; }
 .programImg { display: block; padding: 6px; border-radius: 24px; background: rgba(29, 28, 26, 0.05); position: relative; transition: transform 0.6s var(--ease); }
 .programImg:hover { transform: translateY(-4px); }
 .programImg img { display: block; width: 100%; height: auto; border-radius: 18px; }
-.programImg span { position: absolute; right: 18px; bottom: 18px; padding: 8px 14px; border-radius: 999px; background: rgba(29, 28, 26, 0.82); color: #fff; font-size: 13px; font-weight: 600; backdrop-filter: blur(8px); }
+.programImg .aiNote { position: static; display: block; padding: 10px 8px 4px; border-radius: 0; background: none; color: var(--muted); font-size: 12px; font-weight: 400; backdrop-filter: none; }
+.programImgFrame { position: relative; display: block; }
+.programImg .programImgFrame span { position: absolute; right: 18px; bottom: 18px; padding: 8px 14px; border-radius: 999px; background: rgba(29, 28, 26, 0.82); color: #fff; font-size: 13px; font-weight: 600; backdrop-filter: blur(8px); }
 
 .ylc { margin-top: 64px; display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 40px; align-items: start; }
 .ylcHead { position: sticky; top: 110px; }
