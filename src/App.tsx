@@ -6,7 +6,7 @@ const d = (i: number) => ({ "--i": i } as CSSProperties);
 const metrics = [
   ["4.33", "/ 4.5", "전체 평점평균", "석차 2 / 82 · 수석 장학 3학기"],
   ["6", "회", "교내 공모전 수상", "대상 · 최우수상 포함"],
-  ["5", "번", "팀장·조장 (2026년)", "경진대회 · 일경험 · YLC"],
+  ["6", "번", "팀장·조장 (2026년)", "경진대회 · 일경험 · YLC · 메이커톤"],
   ["2", "년째", "지역아동센터 교육멘토", "2025.3 ~ 현재"]
 ];
 
@@ -29,7 +29,7 @@ const glance: { label: string; head: string; text: string; href: string; go: str
   {
     label: "대표 경험",
     head: "팀을 이끌고 결과를 냈습니다",
-    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 팀장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
+    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 조장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
     href: "#works",
     go: "대표작 세 가지"
   },
@@ -237,7 +237,8 @@ const actCats: [string, string][] = [
 ];
 
 const acts: Act[] = [
-  { cat: "교육 · 멘토링", at: "2025.03", when: "2025.3 ~ 현재", title: "지역아동센터 교육멘토", role: "교외근로 장학생 · 초등학생 영어·수학 지도", text: "학습을 거부하던 경계선 지능 아이를 1년 동안 맡아, 나눗셈을 스스로 풀고 먼저 도움을 요청하도록 이끌었습니다.", anchor: "#about" },
+  { cat: "교육 · 멘토링", at: "2025.03", when: "2025.3 ~ 현재", title: "햇살가득파랑새지역아동센터 교육멘토", role: "교외근로 장학생 · 초등학생 영어·수학 지도", text: "초등학생 영어·수학 학습지도와 프로그램 운영 지원을 맡고 있고, 다문화 멘토링 장학 활동도 함께 하고 있습니다." },
+  { cat: "교육 · 멘토링", at: "2025.04", when: "2025.4 ~ 12", title: "연화지역아동센터 학습지도", role: "대학 청소년교육지원 장학 · 경계선 지능 아동 1:1 전담", text: "학습을 거부하던 경계선 지능 아이를 1년 동안 맡아, 나눗셈을 스스로 풀고 먼저 도움을 요청하도록 이끌었습니다.", anchor: "#about" },
   { cat: "교육 · 멘토링", at: "2025.02", when: "2025 ~ 현재", title: "SMILEAGE 장기 멘토", role: "외국어 포트폴리오 멘토", text: "포트폴리오를 준비하는 후배의 경험과 목표를 듣고 활동의 연결과 계획을 함께 정리합니다.", result: "해마다 10~14명 상담", flag: "#work-3" },
   { cat: "교육 · 멘토링", at: "2026.04", when: "2026.4 ~ 현재", title: "다문화 멘토링", role: "멘토 · 장학 활동", text: "다문화 멘토링 장학생으로 멘토 활동을 하고 있습니다." },
   { cat: "교육 · 멘토링", at: "2024.08", when: "약 7개월", title: "늘벗 공부방 영어 멘토링", role: "중학생 멘티 1:1", text: "먼저 수준을 진단하고, 어휘·문법·독해를 멘티에게 맞춰 나누어 지도했습니다." },
@@ -245,7 +246,7 @@ const acts: Act[] = [
   { cat: "교육 · 멘토링", at: "2024.07", when: "2024.7", title: "선문 초등영어캠프 보조교원", role: "근로장학생", text: "초등학생 대상 영어캠프에서 교육활동을 보조했습니다." },
   { cat: "교육 · 멘토링", at: "2024.06", when: "2024", title: "개인 영어 과외", role: "학생 2명", text: "학생 2명에게 영어를 가르쳤습니다." },
 
-  { cat: "팀 프로젝트 · 일경험", at: "2026.11", when: "2026 · 4주", title: "고용노동부 미래내일 일경험", role: "5조 ‘뷰티 인사이트’ 팀장 · 참여기업 아이디뷰티", text: "헤어 매장 고객관리(CRM) 앱과 데이터 관리 전략을 기획하고 직원용 시연 웹앱을 만들었습니다.", detail: "work", flag: "#work-2" },
+  { cat: "팀 프로젝트 · 일경험", at: "2026.11", when: "2026 · 6주", title: "고용노동부 미래내일 일경험", role: "5조 ‘뷰티 인사이트’ 조장 · 참여기업 아이디뷰티", text: "헤어 매장 고객관리(CRM) 앱과 데이터 관리 전략을 기획하고 직원용 시연 웹앱을 만들었습니다.", detail: "work", flag: "#work-2" },
   { cat: "팀 프로젝트 · 일경험", at: "2026.10", when: "2026-2", title: "사회적기업 경진대회 ‘그린 하우스’", role: "조직이론 팀 프로젝트 · 5인 팀장", text: "자립준비청년이 일터에서 오래 성장하도록 경력성장 체계와 의견 수렴 절차를 설계했습니다.", result: "본선 진출", detail: "greenhouse", flag: "#work-1" },
   { cat: "팀 프로젝트 · 일경험", at: "2026.03", when: "2026.3 ~ 9", title: "ESG 팀 공모 ‘이음’ · 어린이 창업 체험 교실", role: "팀장 · 3개 학과 7명", text: "지역아동센터 초등학생 경제·창업 교육을 기획해 수업안과 QR 보드게임까지 만들었지만, 운영을 끝까지 마치지 못했습니다. 이후로는 시작할 때 역할과 기준부터 정합니다.", detail: "esg" },
   { cat: "팀 프로젝트 · 일경험", at: "2026.05", when: "2026-1", title: "원가회계 원가구조 분석", role: "2인 팀", text: "무인 포토부스의 원가구조를 분석하고 수익성 향상 전략을 제안했습니다.", detail: "cost" },
@@ -254,6 +255,7 @@ const acts: Act[] = [
   ...ylc.map((y, i): Act => ({ cat: "대외활동 · 연수", at: `2026.${["09", "09", "10", "10", "11"][i]}`, when: y.when, title: y.name, role: y.team, topic: y.topic, text: y.mine, detail: y.id })),
   { cat: "대외활동 · 연수", at: "2026.07", when: "2026.7 · 3주", title: "FLY TRACK 1 캐나다 캘거리 연수", role: "Mount Royal University 여름 영어 프로그램", text: "매시간 다른 국적의 학생들과 조를 짜 토론하고 발표했고, 결과보고서에 현지 적응 오리엔테이션 보강을 건의했습니다.", detail: "canada" },
 
+  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon" },
   { cat: "공모전 · 수상", at: "2026.10", when: "2026", title: "SMILEAGE 외국어 포트폴리오 ‘HUMAN LINK’", role: "개인", text: "3년의 외국어 경험을 HRD 진로와 하나의 이야기로 엮었습니다.", result: "동상", detail: "humanlink", flag: "#work-3" },
   { cat: "공모전 · 수상", at: "2026.09", when: "2026", title: "CLEVER:ON 교수·학습 우수사례 공모전", role: "수기분야", text: "PetMart 웹 서비스를 만들며 익힌 THINK → ASK → CHECK → REBUILD 학습법을 수기로 정리했습니다.", result: "장려상 · 혁신원장상", detail: "cleveron" },
   { cat: "공모전 · 수상", at: "2025.10", when: "2025.10", title: "도전! 선문 독서왕 서평쓰기 대회", role: "서평쓰기", text: "", result: "장려상" },
@@ -264,6 +266,7 @@ const acts: Act[] = [
 const sortedActs = [...acts].sort((x, y) => (x.at < y.at ? 1 : -1));
 
 const awardDetail: Record<string, string> = {
+  "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤": "makerthon",
   "2026 SMILEAGE 외국어 포트폴리오 경진대회 (HUMAN LINK)": "humanlink",
   "2026 CLEVER:ON 교수·학습 우수사례 공모전 수기분야": "cleveron",
   "제2회 SMILEAGE 외국어 포트폴리오 경진대회": "smileage",
@@ -273,6 +276,7 @@ const awardDetail: Record<string, string> = {
 const courseDetail: Record<string, string> = { "원가회계 (2026-1)": "cost" };
 
 const awards = [
+  ["2026.12", "대상", "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤"],
   ["2026", "동상", "2026 SMILEAGE 외국어 포트폴리오 경진대회 (HUMAN LINK)"],
   ["2026", "장려상 · 혁신원장상", "2026 CLEVER:ON 교수·학습 우수사례 공모전 수기분야"],
   ["2025.10.29", "장려상", "도전! 선문 독서왕 서평쓰기 대회"],
@@ -550,7 +554,7 @@ export default function App() {
             <div className="storyHead">
               <p className="kind">하이터치 역량 · 공감과 설득</p>
               <h3>“어차피 못해요”라던 아이가 나눗셈을 풀기까지</h3>
-              <small>지역아동센터 교육멘토 · 교외근로 장학생 · 2025.3 ~ 현재</small>
+              <small>연화지역아동센터 · 대학 청소년교육지원 장학 · 2025.4 ~ 12</small>
             </div>
             <ol className="storySteps">
               <li><strong>상황</strong><p>곱셈과 나눗셈을 전혀 하지 못하고 학습을 거부하던 경계선 지능 아이의 전담 지도를 맡았습니다.</p></li>
@@ -647,7 +651,7 @@ export default function App() {
           <ol className="worksIndex">
             {[
               ["#work-1", "사회적기업 경진대회 ‘그린 하우스’", "팀장 · 자립준비청년 인사 제도 설계 · 본선 진출"],
-              ["#work-2", "고용노동부 미래내일 일경험", "5조 팀장 · 헤어 매장 CRM 기획과 시연 영상"],
+              ["#work-2", "고용노동부 미래내일 일경험", "5조 조장 · 헤어 매장 CRM 기획과 시연 영상"],
               ["#work-3", "SMILEAGE 포트폴리오와 멘토링", "대상 수상 → 장기 멘토 · 해마다 후배 10~14명 상담"]
             ].map(([href, t, x], i) => (
               <li key={href} className="reveal" style={d(i)}>
@@ -753,20 +757,20 @@ export default function App() {
         <section className="block work" id="work-2">
           <SectionHead
             label="대표작 02 · 일경험"
-            title="현장 직원이 실제로 쓸 수 있는 방식을, 팀장으로 기획했습니다"
-            text="고용노동부 미래내일 일경험 프로젝트형 · 2026 · 5조 ‘뷰티 인사이트’ 팀장"
+            title="현장 직원이 실제로 쓸 수 있는 방식을, 조장으로 기획했습니다"
+            text="고용노동부 미래내일 일경험 프로젝트형 · 2026 · 5조 ‘뷰티 인사이트’ 조장"
           />
           <article className="program reveal">
             <div className="programText">
               <p className="kind">고용노동부 「미래내일 일경험」 프로젝트형 · 참여기업 아이디뷰티</p>
               <h3>헤어 매장 손님의 이야기가 다음 방문까지 이어지도록, CRM을 기획했습니다</h3>
               <p>
-                4주 동안 5조 ‘뷰티 인사이트’의 팀장으로, 헤어뷰티 매장에 맞는 고객관리(CRM) 앱과 데이터 관리 전략을
+                6주 동안 5조 ‘뷰티 인사이트’의 조장으로, 헤어뷰티 매장에 맞는 고객관리(CRM) 앱과 데이터 관리 전략을
                 기획했습니다. 국내외 CRM 서비스 9개를 비교하고 매장 점장을 인터뷰해, 사전·사후 카르테와 헤어 카드,
                 사후 상담·케어 흐름을 제안했습니다.
               </p>
               <dl className="projectFacts">
-                <div><dt>내 역할</dt><dd><b>팀장</b> · 팀원별 조사 자료 통합, 현장 인터뷰와 멘토 소통, 고객 데이터 수집·관리 방안 조사</dd></div>
+                <div><dt>내 역할</dt><dd><b>조장</b> · 팀원별 조사 자료 통합, 현장 인터뷰와 멘토 소통, 고객 데이터 수집·관리 방안 조사</dd></div>
                 <div><dt>직접 만든 것</dt><dd>직원용 CRM 시연 웹앱 · 재방문 아이디어 ‘HAIR FLASH’ (빈 예약 시간을 맞는 고객에게 안내)</dd></div>
                 <div><dt>산출물</dt><dd>최종 결과보고서(2026.11) · 발표 자료 · 보도자료 · 고객 여정 인포그래픽</dd></div>
               </dl>
