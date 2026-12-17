@@ -496,6 +496,19 @@ html.sheetOpen { overflow: hidden; }
 .trait p { margin-top: 10px; font-size: 15px; color: var(--ink-2); }
 .trait.weak { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
 .trait.weak .num { color: var(--muted); }
+.trait { display: flex; flex-direction: column; }
+.trait small { margin-top: auto; padding-top: 14px; font-size: 13px; color: var(--muted); }
+.trait.weak p + p { margin-top: 8px; }
+.traitImg, .valueImg { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; overflow: hidden; border-radius: 16px; box-shadow: inset 0 0 0 1px rgba(29, 28, 26, 0.06); }
+.traitImg { margin-bottom: 20px; }
+.traitImg img, .valueImg img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; transition: transform 0.6s var(--ease); }
+.traitImg:hover img, .valueImg:hover img { transform: scale(1.04); }
+.traitImg:focus-visible, .valueImg:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.valueImg { margin-bottom: 18px; }
+.valueQuote { align-self: center; }
+.valueQuote h3 { font-size: clamp(22px, 2.4vw, 28px); line-height: 1.4; }
+.valueQuote h3::before { content: "“"; display: block; font-size: 64px; line-height: 0.8; color: var(--accent); }
+.valueImg img { aspect-ratio: 16 / 9; }
 
 .values { margin-top: 64px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; border-top: 1px solid var(--ink); padding-top: 32px; }
 .value h3 { margin-top: 10px; font-size: 20px; line-height: 1.45; letter-spacing: -0.02em; }

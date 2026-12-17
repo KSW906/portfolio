@@ -542,77 +542,73 @@ export default function App() {
         <section className="about" id="about">
           <div className="aboutLead reveal">
             <p className="secLabel">저는 이런 사람입니다</p>
-            <h2>아이들을 가르치며 찾은 방향</h2>
+            <h2>누군가 성장하도록 곁에서 돕는 일이 좋습니다</h2>
             <p>
-              아이들에게 영어와 수학을 가르치며, 같은 내용도 사람마다 다르게 설명해야 한다는 것을 배웠습니다.
-              아이가 달라지는 모습을 보며 느낀 보람을, 이제는 낯선 조직에 들어온 신입사원이 적응하고 성장하도록
-              돕는 일로 이어가고 싶습니다.
+              아이들에게 영어와 수학을 가르치며 그 보람을 알았습니다. 이제는 신입사원이 조직에 적응하고 자라도록
+              돕는 HRD 담당자가 되고 싶습니다.
             </p>
           </div>
 
           <article className="story reveal">
             <div className="storyHead">
-              <p className="kind">하이터치 역량 · 공감과 설득</p>
+              <p className="kind">가장 기억에 남는 학생</p>
               <h3>“어차피 못해요”라던 아이가 나눗셈을 풀기까지</h3>
-              <small>연화지역아동센터 · 대학 청소년교육지원 장학 · 2025.4 ~ 12</small>
+              <small>연화지역아동센터 · 경계선 지능 아동 1:1 전담 · 2025.4 ~ 12</small>
             </div>
             <ol className="storySteps">
-              <li><strong>상황</strong><p>곱셈과 나눗셈을 전혀 하지 못하고 학습을 거부하던 경계선 지능 아이의 전담 지도를 맡았습니다.</p></li>
-              <li><strong>행동</strong><p>약 1년 동안 경계선 지능의 특성과 지도법을 찾아 공부했습니다. 좋아하는 주제로 대화를 먼저 나누고, 시각 자료와 교구로 아이의 속도에 맞췄습니다. “이 세 문제만 풀어 보자”처럼 작은 목표를 주고, 결과보다 노력한 과정을 칭찬했습니다.</p></li>
-              <li><strong>변화</strong><p>1년 뒤 아이는 나눗셈까지 스스로 풀었고, 어려운 문제가 나오면 포기하지 않고 도움을 요청하게 되었습니다.</p></li>
+              <li><strong>처음</strong><p>곱셈과 나눗셈을 하지 못하고 공부 자체를 거부했습니다.</p></li>
+              <li><strong>한 일</strong><p>경계선 지능 지도법을 공부하고, 시각 자료와 교구로 아이의 속도에 맞췄습니다. “세 문제만 풀어 보자”처럼 목표를 작게 나눴습니다.</p></li>
+              <li><strong>변화</strong><p>연말에는 나눗셈을 스스로 풀고, 막히면 포기하지 않고 도움을 요청했습니다.</p></li>
             </ol>
-            <p className="storyNote">진도를 끝내는 것보다 이해했는지 확인하는 것이 교육이라는 걸 배웠습니다. 교육받은 내용을 현장에서 쓸 수 있게 돕는 HRD 담당자가 되고 싶은 이유입니다.</p>
+            <p className="storyNote">진도를 끝내는 것보다 이해했는지 확인하는 것, 교육받은 내용을 현장에서 쓰게 돕는 HRD의 일과 같다고 생각합니다.</p>
           </article>
 
           <div className="traits">
             {[
-              ["다시 확인하는 사람", "이해가 안 되거나 틀린 부분은 그냥 넘기지 않습니다. 시험은 3주 전부터 준비하고, 헷갈린 개념은 관련 문제까지 다시 풉니다. 팀 발표자료도 내용과 글자 크기, 자료의 정확성까지 살핍니다."],
-              ["먼저 다가가는 사람", "대학 입학 전에는 내향적이었습니다. 기다리기만 하면 만날 기회도 줄어든다고 생각해, 신입생 OT와 비바체 오케스트라 동아리에서 먼저 인사를 건넸습니다. 지금은 상대가 지나가듯 한 말도 기억하려고 합니다."],
-              ["직접 해 보는 사람", "관심이 생기면 먼저 신청해 봅니다. 코딩을 몰랐지만 AI와 함께 PetMart를 만들었고, 기대와 달랐던 프롬프트 강의는 그만두는 대신 다른 방법을 찾아 계속 공부했습니다."]
-            ].map(([t, x], i) => (
+              ["다시 확인하는 사람", "계획을 세우면 달성률로 다시 점검합니다. 틀린 개념은 관련 문제까지 다시 풉니다.", "/docs/story-pt-05.jpg", "2024 1학기 실천계획 점검표 · 달성률 100%", "storycasting"],
+              ["먼저 다가가는 사람", "내향적이었지만 신입생 OT와 오케스트라 동아리에서 먼저 인사를 건넸고, 캐나다 연수에서는 매시간 바뀌는 조원과 토론했습니다.", "/canada-class.jpg", "캐나다 캘거리 연수 수업 · 2026.7", "canada"],
+              ["직접 해 보는 사람", "코딩을 몰랐지만 AI와 함께 쇼핑몰 PetMart를 만들고, 그 과정을 학습법 수기로 정리했습니다.", "/docs/cleveron-poster-01.jpg", "CLEVER:ON 학습 수기 전시 자료", "cleveron"]
+            ].map(([t, x, img, cap, id], i) => (
               <article className="trait reveal" key={t} style={d(i)}>
+                <button type="button" className="traitImg" onClick={() => setOpen(id)}>
+                  <img src={img} alt={cap} loading="lazy" decoding="async" />
+                </button>
                 <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{t}</h3>
                 <p>{x}</p>
+                <small>{cap}</small>
               </article>
             ))}
             <article className="trait weak reveal" style={d(3)}>
               <span className="num">보완 중</span>
               <h3>부탁을 쉽게 거절하지 못합니다</h3>
-              <p>
-                여러 프로젝트의 팀장을 맡고 있던 2026년, 마케팅 대회 팀장까지 떠맡아 밤늦게까지 일한 적이 있습니다.
-                지금은 부탁을 받으면 역할 분담부터 정하고, 상대가 자기 몫을 해 보도록 한 뒤 제 시간이 되는 범위에서 돕습니다.
-              </p>
+              <p>2026년에 팀장을 여럿 맡은 채 마케팅 대회 팀장까지 떠맡아 밤늦게까지 일했습니다.</p>
+              <p>지금은 역할 분담부터 정하고, 제 시간이 되는 범위에서 돕습니다.</p>
             </article>
           </div>
 
           <div className="values">
-            <article className="value reveal">
+            <article className="value valueQuote reveal">
               <p className="kind">일할 때 지키는 기준 · 공정성</p>
-              <h3>모두를 만족시킬 수는 없어도, 왜 그렇게 정했는지는 납득할 수 있어야 합니다</h3>
-              <p>
-                팀장을 맡으면 역할을 정하기 전에 팀원 모두에게 희망 업무 1·2순위를 받습니다. 희망이 겹치면 미리 알린
-                방식대로 사다리타기로 정합니다. 결정 전에 의견을 들을 기회를 주고, 정한 기준은 끝까지 똑같이 적용합니다.
-              </p>
+              <h3>모두를 만족시킬 수는 없어도, 정한 이유는 납득할 수 있어야 합니다</h3>
+              <p>팀장을 맡으면 희망 업무 1·2순위를 먼저 받고, 겹치면 미리 알린 방식대로 정합니다. 정한 기준은 끝까지 똑같이 적용합니다.</p>
             </article>
             <article className="value reveal" style={d(1)}>
+              <button type="button" className="valueImg" onClick={() => setOpen("esg")}>
+                <img src="/docs/esg-mid-07.jpg" alt="ESG 이음 지역아동센터 경제교육 수업안 PPT" loading="lazy" decoding="async" />
+              </button>
               <p className="kind">실패에서 배운 것 · ESG 공모 ‘이음’ 팀장</p>
               <h3>갈등을 푸는 것과 끝까지 해내는 것은 다른 일이었습니다</h3>
-              <p>
-                3개 학과 7명이 모인 팀에서 갈등이 생길 때마다 팀원을 따로 만나 이야기를 들었지만, 참여가 줄면서 프로그램을
-                끝까지 운영하지 못했습니다. 이후로는 시작할 때 운영 방식과 역할을 먼저 정하고, 팀원이 조사한 자료를 직접
-                검토해 피드백합니다. 이후 팀장을 맡은 프로젝트는 이렇게 끝까지 마쳤습니다.
-              </p>
+              <p>팀원 참여가 줄면서 아이들 경제교육 프로그램을 끝까지 운영하지 못했습니다. 이후로는 시작할 때 역할과 운영 방식부터 정하고, 그 뒤 맡은 프로젝트는 끝까지 마쳤습니다.</p>
               <More id="esg" label="기획서와 발표 자료 보기" />
             </article>
             <article className="value reveal" style={d(2)}>
+              <button type="button" className="valueImg" onClick={() => setOpen("storycasting")}>
+                <img src="/docs/story-pt-01.jpg" alt="2024 도전장학 스토리캐스팅 발표 PT 표지: 내 인생의 커리어 컨설턴트" loading="lazy" decoding="async" />
+              </button>
               <p className="kind">진로를 정한 과정</p>
-              <h3>잘할 수 있는 공부와 오래 하고 싶은 일은 달랐습니다</h3>
-              <p>
-                1·2학년 때는 회계를 생각했고 성적도 잘 나왔습니다. 하지만 아이들을 가르치고, 후배를 상담하고, 팀을
-                조율할 때 더 오래 관심이 갔습니다. 조직행동론과 조직이론을 듣고, 노무사 선배와 현직자의 이야기를 들으며
-                인사·HRD로 방향을 정했습니다. 숫자를 정확히 보는 습관은 인사 업무에서도 쓰입니다.
-              </p>
+              <h3>잘하는 공부와 오래 하고 싶은 일은 달랐습니다</h3>
+              <p>회계 성적도 좋았지만, 아이들을 가르치고 후배를 상담할 때 더 오래 마음이 갔습니다. 1학년 때 꿈꾼 ‘커리어 컨설턴트’가 지금의 인사·HRD 목표로 이어졌습니다.</p>
             </article>
           </div>
 
