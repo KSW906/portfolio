@@ -22,16 +22,16 @@ const glance: { label: string; head: string; text: string; href: string; go: str
   {
     label: "왜 인사·HRD인가",
     head: "아이들의 변화에서 보람을 찾았습니다",
-    text: "학습을 거부하던 아이가 1년 만에 나눗셈을 스스로 풀게 된 경험이, 신입사원의 적응과 성장을 돕고 싶다는 목표로 이어졌습니다.",
+    text: "학습을 거부하던 아이가 아홉 달 만에 나눗셈을 스스로 풀게 된 경험이, 신입사원의 적응과 성장을 돕고 싶다는 목표로 이어졌습니다.",
     href: "#about",
     go: "대표 이야기"
   },
   {
     label: "대표 경험",
     head: "팀을 이끌고 결과를 냈습니다",
-    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 조장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
+    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 조장, AI 문제해결 서비스 메이커톤 대상 팀 ‘변수’ 팀장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
     href: "#works",
-    go: "대표작 세 가지"
+    go: "대표작 네 가지"
   },
   {
     label: "학업",
@@ -238,7 +238,7 @@ const actCats: [string, string][] = [
 
 const acts: Act[] = [
   { cat: "교육 · 멘토링", at: "2025.03", when: "2025.3 ~ 현재", title: "햇살가득파랑새지역아동센터 교육멘토", role: "교외근로 장학생 · 초등학생 영어·수학 지도", text: "초등학생 영어·수학 학습지도와 프로그램 운영 지원을 맡고 있고, 다문화 멘토링 장학 활동도 함께 하고 있습니다." },
-  { cat: "교육 · 멘토링", at: "2025.04", when: "2025.4 ~ 12", title: "연화지역아동센터 학습지도", role: "대학 청소년교육지원 장학 · 경계선 지능 아동 1:1 전담", text: "학습을 거부하던 경계선 지능 아이를 1년 동안 맡아, 나눗셈을 스스로 풀고 먼저 도움을 요청하도록 이끌었습니다.", anchor: "#about" },
+  { cat: "교육 · 멘토링", at: "2025.04", when: "2025.4 ~ 12", title: "연화지역아동센터 학습지도", role: "대학 청소년교육지원 장학 · 경계선 지능 아동 1:1 전담", text: "학습을 거부하던 경계선 지능 아이를 아홉 달 동안 맡아, 나눗셈을 스스로 풀고 먼저 도움을 요청하도록 이끌었습니다.", anchor: "#about" },
   { cat: "교육 · 멘토링", at: "2025.02", when: "2025 ~ 현재", title: "SMILEAGE 장기 멘토", role: "외국어 포트폴리오 멘토", text: "포트폴리오를 준비하는 후배의 경험과 목표를 듣고 활동의 연결과 계획을 함께 정리합니다.", result: "해마다 10~14명 상담", flag: "#work-3" },
   { cat: "교육 · 멘토링", at: "2026.04", when: "2026.4 ~ 현재", title: "다문화 멘토링", role: "멘토 · 장학 활동", text: "다문화 멘토링 장학생으로 멘토 활동을 하고 있습니다." },
   { cat: "교육 · 멘토링", at: "2024.08", when: "약 7개월", title: "늘벗 공부방 영어 멘토링", role: "중학생 멘티 1:1", text: "먼저 수준을 진단하고, 어휘·문법·독해를 멘티에게 맞춰 나누어 지도했습니다." },
@@ -255,7 +255,7 @@ const acts: Act[] = [
   ...ylc.map((y, i): Act => ({ cat: "대외활동 · 연수", at: `2026.${["09", "09", "10", "10", "11"][i]}`, when: y.when, title: y.name, role: y.team, topic: y.topic, text: y.mine, detail: y.id })),
   { cat: "대외활동 · 연수", at: "2026.07", when: "2026.7 · 3주", title: "FLY TRACK 1 캐나다 캘거리 연수", role: "Mount Royal University 여름 영어 프로그램", text: "매시간 다른 국적의 학생들과 조를 짜 토론하고 발표했고, 결과보고서에 현지 적응 오리엔테이션 보강을 건의했습니다.", detail: "canada" },
 
-  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon" },
+  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon", flag: "#work-4" },
   { cat: "공모전 · 수상", at: "2026.10", when: "2026", title: "SMILEAGE 외국어 포트폴리오 ‘HUMAN LINK’", role: "개인", text: "3년의 외국어 경험을 HRD 진로와 하나의 이야기로 엮었습니다.", result: "동상", detail: "humanlink", flag: "#work-3" },
   { cat: "공모전 · 수상", at: "2026.09", when: "2026", title: "CLEVER:ON 교수·학습 우수사례 공모전", role: "수기분야", text: "PetMart 웹 서비스를 만들며 익힌 THINK → ASK → CHECK → REBUILD 학습법을 수기로 정리했습니다.", result: "장려상 · 혁신원장상", detail: "cleveron" },
   { cat: "공모전 · 수상", at: "2025.10", when: "2025.10", title: "도전! 선문 독서왕 서평쓰기 대회", role: "서평쓰기", text: "", result: "장려상" },
@@ -542,77 +542,73 @@ export default function App() {
         <section className="about" id="about">
           <div className="aboutLead reveal">
             <p className="secLabel">저는 이런 사람입니다</p>
-            <h2>아이들을 가르치며 찾은 방향</h2>
+            <h2>누군가 성장하도록 곁에서 돕는 일이 좋습니다</h2>
             <p>
-              아이들에게 영어와 수학을 가르치며, 같은 내용도 사람마다 다르게 설명해야 한다는 것을 배웠습니다.
-              아이가 달라지는 모습을 보며 느낀 보람을, 이제는 낯선 조직에 들어온 신입사원이 적응하고 성장하도록
-              돕는 일로 이어가고 싶습니다.
+              아이들에게 영어와 수학을 가르치며 그 보람을 알았습니다. 이제는 신입사원이 조직에 적응하고 자라도록
+              돕는 HRD 담당자가 되고 싶습니다.
             </p>
           </div>
 
           <article className="story reveal">
             <div className="storyHead">
-              <p className="kind">하이터치 역량 · 공감과 설득</p>
+              <p className="kind">가장 기억에 남는 학생</p>
               <h3>“어차피 못해요”라던 아이가 나눗셈을 풀기까지</h3>
-              <small>연화지역아동센터 · 대학 청소년교육지원 장학 · 2025.4 ~ 12</small>
+              <small>연화지역아동센터 · 경계선 지능 아동 1:1 전담 · 2025.4 ~ 12</small>
             </div>
             <ol className="storySteps">
-              <li><strong>상황</strong><p>곱셈과 나눗셈을 전혀 하지 못하고 학습을 거부하던 경계선 지능 아이의 전담 지도를 맡았습니다.</p></li>
-              <li><strong>행동</strong><p>약 1년 동안 경계선 지능의 특성과 지도법을 찾아 공부했습니다. 좋아하는 주제로 대화를 먼저 나누고, 시각 자료와 교구로 아이의 속도에 맞췄습니다. “이 세 문제만 풀어 보자”처럼 작은 목표를 주고, 결과보다 노력한 과정을 칭찬했습니다.</p></li>
-              <li><strong>변화</strong><p>1년 뒤 아이는 나눗셈까지 스스로 풀었고, 어려운 문제가 나오면 포기하지 않고 도움을 요청하게 되었습니다.</p></li>
+              <li><strong>처음</strong><p>곱셈과 나눗셈을 하지 못하고 공부 자체를 거부했습니다.</p></li>
+              <li><strong>한 일</strong><p>경계선 지능 지도법을 공부하고, 시각 자료와 교구로 아이의 속도에 맞췄습니다. “세 문제만 풀어 보자”처럼 목표를 작게 나눴습니다.</p></li>
+              <li><strong>변화</strong><p>연말에는 나눗셈을 스스로 풀고, 막히면 포기하지 않고 도움을 요청했습니다.</p></li>
             </ol>
-            <p className="storyNote">진도를 끝내는 것보다 이해했는지 확인하는 것이 교육이라는 걸 배웠습니다. 교육받은 내용을 현장에서 쓸 수 있게 돕는 HRD 담당자가 되고 싶은 이유입니다.</p>
+            <p className="storyNote">진도를 끝내는 것보다 이해했는지 확인하는 것, 교육받은 내용을 현장에서 쓰게 돕는 HRD의 일과 같다고 생각합니다.</p>
           </article>
 
           <div className="traits">
             {[
-              ["다시 확인하는 사람", "이해가 안 되거나 틀린 부분은 그냥 넘기지 않습니다. 시험은 3주 전부터 준비하고, 헷갈린 개념은 관련 문제까지 다시 풉니다. 팀 발표자료도 내용과 글자 크기, 자료의 정확성까지 살핍니다."],
-              ["먼저 다가가는 사람", "대학 입학 전에는 내향적이었습니다. 기다리기만 하면 만날 기회도 줄어든다고 생각해, 신입생 OT와 비바체 오케스트라 동아리에서 먼저 인사를 건넸습니다. 지금은 상대가 지나가듯 한 말도 기억하려고 합니다."],
-              ["직접 해 보는 사람", "관심이 생기면 먼저 신청해 봅니다. 코딩을 몰랐지만 AI와 함께 PetMart를 만들었고, 기대와 달랐던 프롬프트 강의는 그만두는 대신 다른 방법을 찾아 계속 공부했습니다."]
-            ].map(([t, x], i) => (
+              ["다시 확인하는 사람", "계획을 세우면 달성률로 다시 점검합니다. 틀린 개념은 관련 문제까지 다시 풉니다.", "/docs/story-pt-05.jpg", "2024 1학기 실천계획 점검표 · 달성률 100%", "storycasting"],
+              ["먼저 다가가는 사람", "내향적이었지만 신입생 OT와 오케스트라 동아리에서 먼저 인사를 건넸고, 캐나다 연수에서는 매시간 바뀌는 조원과 토론했습니다.", "/canada-class.jpg", "캐나다 캘거리 연수 수업 · 2026.7", "canada"],
+              ["직접 해 보는 사람", "코딩을 몰랐지만 AI와 함께 쇼핑몰 PetMart를 만들고, 그 과정을 학습법 수기로 정리했습니다.", "/docs/cleveron-poster-01.jpg", "CLEVER:ON 학습 수기 전시 자료", "cleveron"]
+            ].map(([t, x, img, cap, id], i) => (
               <article className="trait reveal" key={t} style={d(i)}>
+                <button type="button" className="traitImg" onClick={() => setOpen(id)}>
+                  <img src={img} alt={cap} loading="lazy" decoding="async" />
+                </button>
                 <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{t}</h3>
                 <p>{x}</p>
+                <small>{cap}</small>
               </article>
             ))}
             <article className="trait weak reveal" style={d(3)}>
               <span className="num">보완 중</span>
               <h3>부탁을 쉽게 거절하지 못합니다</h3>
-              <p>
-                여러 프로젝트의 팀장을 맡고 있던 2026년, 마케팅 대회 팀장까지 떠맡아 밤늦게까지 일한 적이 있습니다.
-                지금은 부탁을 받으면 역할 분담부터 정하고, 상대가 자기 몫을 해 보도록 한 뒤 제 시간이 되는 범위에서 돕습니다.
-              </p>
+              <p>2026년에 팀장을 여럿 맡은 채 마케팅 대회 팀장까지 떠맡아 밤늦게까지 일했습니다.</p>
+              <p>지금은 역할 분담부터 정하고, 제 시간이 되는 범위에서 돕습니다.</p>
             </article>
           </div>
 
           <div className="values">
-            <article className="value reveal">
+            <article className="value valueQuote reveal">
               <p className="kind">일할 때 지키는 기준 · 공정성</p>
-              <h3>모두를 만족시킬 수는 없어도, 왜 그렇게 정했는지는 납득할 수 있어야 합니다</h3>
-              <p>
-                팀장을 맡으면 역할을 정하기 전에 팀원 모두에게 희망 업무 1·2순위를 받습니다. 희망이 겹치면 미리 알린
-                방식대로 사다리타기로 정합니다. 결정 전에 의견을 들을 기회를 주고, 정한 기준은 끝까지 똑같이 적용합니다.
-              </p>
+              <h3>모두를 만족시킬 수는 없어도, 정한 이유는 납득할 수 있어야 합니다</h3>
+              <p>팀장을 맡으면 희망 업무 1·2순위를 먼저 받고, 겹치면 미리 알린 방식대로 정합니다. 정한 기준은 끝까지 똑같이 적용합니다.</p>
             </article>
             <article className="value reveal" style={d(1)}>
+              <button type="button" className="valueImg" onClick={() => setOpen("esg")}>
+                <img src="/docs/esg-mid-07.jpg" alt="ESG 이음 지역아동센터 경제교육 수업안 PPT" loading="lazy" decoding="async" />
+              </button>
               <p className="kind">실패에서 배운 것 · ESG 공모 ‘이음’ 팀장</p>
               <h3>갈등을 푸는 것과 끝까지 해내는 것은 다른 일이었습니다</h3>
-              <p>
-                3개 학과 7명이 모인 팀에서 갈등이 생길 때마다 팀원을 따로 만나 이야기를 들었지만, 참여가 줄면서 프로그램을
-                끝까지 운영하지 못했습니다. 이후로는 시작할 때 운영 방식과 역할을 먼저 정하고, 팀원이 조사한 자료를 직접
-                검토해 피드백합니다. 이후 팀장을 맡은 프로젝트는 이렇게 끝까지 마쳤습니다.
-              </p>
+              <p>팀원 참여가 줄면서 아이들 경제교육 프로그램을 끝까지 운영하지 못했습니다. 이후로는 시작할 때 역할과 운영 방식부터 정하고, 그 뒤 맡은 프로젝트는 끝까지 마쳤습니다.</p>
               <More id="esg" label="기획서와 발표 자료 보기" />
             </article>
             <article className="value reveal" style={d(2)}>
+              <button type="button" className="valueImg" onClick={() => setOpen("storycasting")}>
+                <img src="/docs/story-pt-01.jpg" alt="2024 도전장학 스토리캐스팅 발표 PT 표지: 내 인생의 커리어 컨설턴트" loading="lazy" decoding="async" />
+              </button>
               <p className="kind">진로를 정한 과정</p>
-              <h3>잘할 수 있는 공부와 오래 하고 싶은 일은 달랐습니다</h3>
-              <p>
-                1·2학년 때는 회계를 생각했고 성적도 잘 나왔습니다. 하지만 아이들을 가르치고, 후배를 상담하고, 팀을
-                조율할 때 더 오래 관심이 갔습니다. 조직행동론과 조직이론을 듣고, 노무사 선배와 현직자의 이야기를 들으며
-                인사·HRD로 방향을 정했습니다. 숫자를 정확히 보는 습관은 인사 업무에서도 쓰입니다.
-              </p>
+              <h3>잘하는 공부와 오래 하고 싶은 일은 달랐습니다</h3>
+              <p>회계 성적도 좋았지만, 아이들을 가르치고 후배를 상담할 때 더 오래 마음이 갔습니다. 1학년 때 꿈꾼 ‘커리어 컨설턴트’가 지금의 인사·HRD 목표로 이어졌습니다.</p>
             </article>
           </div>
 
@@ -641,18 +637,19 @@ export default function App() {
           </div>
         </section>
 
-        {/* 대표작: 세 가지를 먼저 보여 줌 */}
+        {/* 대표작: 네 가지를 먼저 보여 줌 */}
         <section className="works" id="works">
           <div className="worksHead reveal">
             <p className="secLabel">대표작</p>
-            <h2>저를 가장 잘 보여 주는 세 가지 작업</h2>
-            <p>인사 제도를 설계한 일, 팀을 이끌어 결과를 낸 일, 사람의 성장을 곁에서 도운 일을 하나씩 골랐습니다. 나머지 활동은 아래 ‘전체 활동’에 모두 모았습니다.</p>
+            <h2>저를 가장 잘 보여 주는 네 가지 작업</h2>
+            <p>인사 제도를 설계한 일, 팀을 이끌어 결과를 낸 일, 사람의 성장을 곁에서 도운 일, 현장의 불편을 서비스로 풀어 상을 받은 일을 하나씩 골랐습니다. 나머지 활동은 아래 ‘전체 활동’에 모두 모았습니다.</p>
           </div>
           <ol className="worksIndex">
             {[
               ["#work-1", "사회적기업 경진대회 ‘그린 하우스’", "팀장 · 자립준비청년 인사 제도 설계 · 본선 진출"],
               ["#work-2", "고용노동부 미래내일 일경험", "5조 조장 · 헤어 매장 CRM 기획과 시연 영상"],
-              ["#work-3", "SMILEAGE 포트폴리오와 멘토링", "대상 수상 → 장기 멘토 · 해마다 후배 10~14명 상담"]
+              ["#work-3", "SMILEAGE 포트폴리오와 멘토링", "대상 수상 → 장기 멘토 · 해마다 후배 10~14명 상담"],
+              ["#work-4", "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", "팀장 · 교통사고 처리 정보를 한 화면에 · 대상"]
             ].map(([href, t, x], i) => (
               <li key={href} className="reveal" style={d(i)}>
                 <a href={href}>
@@ -843,6 +840,75 @@ export default function App() {
                 </button>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* 대표작 04: 메이커톤 */}
+        <section className="block work" id="work-4">
+          <SectionHead
+            label="대표작 04 · 메이커톤"
+            title="흩어진 사고 정보를 한 화면에 모으는 서비스로, 팀장으로서 대상을 받았습니다"
+            text="2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤 · 2026.12.4 ~ 5 · 3인 팀 ‘변수’ 팀장 · 대상"
+          />
+          <div className="maker">
+            <aside className="makerStats reveal">
+              <p className="kind">먼저 확인한 문제 · 설문 119명, 인터뷰 2명</p>
+              <ol>
+                {[
+                  ["52%", "같은 사고 내용을 세 번 넘게 다시 설명했습니다"],
+                  ["48%", "지금 처리가 어디까지 됐는지 몰랐습니다"],
+                  ["41%", "누가 담당자인지 헷갈렸습니다"]
+                ].map(([n, t]) => (
+                  <li key={n}>
+                    <strong>{n}</strong>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ol>
+              <small>교통사고 경험 응답자 46명 기준 · 2026.12.2 집계</small>
+            </aside>
+
+            <div className="makerText reveal" style={d(1)}>
+              <p className="kind">AI 교통사고 관리 플랫폼 ‘사고뭉치’</p>
+              <h3>사고 당사자와 보험사가 같은 기록을 보면, 같은 설명을 되풀이하지 않아도 됩니다</h3>
+              <p>
+                교통사고 한 건은 경찰, 양쪽 보험사, 병원, 공업사를 거치며 길면 한 달 넘게 이어집니다. 팀원이 실제로
+                겪은 사고에서 출발해, 당사자는 문자 링크로 진행 상황을 보고 보험사는 담당자가 바뀔 때 인계 카드로 앞
+                내용을 넘기는 서비스를 기획하고 시연했습니다. AI는 정리와 안내만 맡고, 과실과 금액은 사람이 판단하도록
+                선을 그었습니다.
+              </p>
+              <ul className="makerShift" aria-label="달라지는 점">
+                {[
+                  ["담당자가 바뀔 때마다 사고 경위를 처음부터 다시 설명", "인계 카드로 앞 담당자의 약속과 기록이 그대로 넘어감"],
+                  ["지금 몇 단계인지, 누가 담당인지 전화로 물어봄", "문자 링크 하나로 단계·담당자·할 일과 기한을 확인"]
+                ].map(([b, a]) => (
+                  <li key={b}>
+                    <span className="before">{b}</span>
+                    <Arrow />
+                    <span className="after">{a}</span>
+                  </li>
+                ))}
+              </ul>
+              <dl className="projectFacts">
+                <div><dt>내 역할</dt><dd><b>팀장</b> · 발표 대본 작성 (9분 30초, 장별 시간 배분과 시연 설명)</dd></div>
+                <div><dt>산출물</dt><dd>문제정의서 · AI 서비스 설계도 · 최종 통합 기획안 · 설문·인터뷰 결과 · 발표자료 · 시연 영상</dd></div>
+              </dl>
+              <p className="caseLink">
+                <span>HR 연결</span>
+                담당자가 바뀌어도 앞사람의 약속과 맥락이 끊기지 않게 하는 일은, 인사 업무의 인수인계를 설계하는 일과 같습니다.
+              </p>
+              <More id="makerthon" label="발표자료와 기획안 보기" />
+            </div>
+
+            <figure className="makerVideo reveal">
+              <video controls preload="none" playsInline poster="/makerthon-demo-poster.jpg">
+                <source src="/makerthon-demo.mp4" type="video/mp4" />
+              </video>
+              <figcaption>
+                <strong>앱 시연 영상 · 1분 30초 · 소리 없음</strong>
+                <span>고객 접수, 두 보험사의 수신, 진행 상황 반영, 담당자 변경 때 인계 카드까지 실제로 만든 화면으로 보여 줍니다. 고객 정보는 모두 가상입니다.</span>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
