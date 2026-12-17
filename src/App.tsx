@@ -29,9 +29,9 @@ const glance: { label: string; head: string; text: string; href: string; go: str
   {
     label: "대표 경험",
     head: "팀을 이끌고 결과를 냈습니다",
-    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 조장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
+    text: "사회적기업 경진대회 본선 진출 팀 ‘그린 하우스’ 팀장, 고용노동부 미래내일 일경험 5조 조장, AI 문제해결 서비스 메이커톤 대상 팀 ‘변수’ 팀장, SMILEAGE 장기 멘토 (해마다 후배 10~14명 상담).",
     href: "#works",
-    go: "대표작 세 가지"
+    go: "대표작 네 가지"
   },
   {
     label: "학업",
@@ -255,7 +255,7 @@ const acts: Act[] = [
   ...ylc.map((y, i): Act => ({ cat: "대외활동 · 연수", at: `2026.${["09", "09", "10", "10", "11"][i]}`, when: y.when, title: y.name, role: y.team, topic: y.topic, text: y.mine, detail: y.id })),
   { cat: "대외활동 · 연수", at: "2026.07", when: "2026.7 · 3주", title: "FLY TRACK 1 캐나다 캘거리 연수", role: "Mount Royal University 여름 영어 프로그램", text: "매시간 다른 국적의 학생들과 조를 짜 토론하고 발표했고, 결과보고서에 현지 적응 오리엔테이션 보강을 건의했습니다.", detail: "canada" },
 
-  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon" },
+  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon", flag: "#work-4" },
   { cat: "공모전 · 수상", at: "2026.10", when: "2026", title: "SMILEAGE 외국어 포트폴리오 ‘HUMAN LINK’", role: "개인", text: "3년의 외국어 경험을 HRD 진로와 하나의 이야기로 엮었습니다.", result: "동상", detail: "humanlink", flag: "#work-3" },
   { cat: "공모전 · 수상", at: "2026.09", when: "2026", title: "CLEVER:ON 교수·학습 우수사례 공모전", role: "수기분야", text: "PetMart 웹 서비스를 만들며 익힌 THINK → ASK → CHECK → REBUILD 학습법을 수기로 정리했습니다.", result: "장려상 · 혁신원장상", detail: "cleveron" },
   { cat: "공모전 · 수상", at: "2025.10", when: "2025.10", title: "도전! 선문 독서왕 서평쓰기 대회", role: "서평쓰기", text: "", result: "장려상" },
@@ -641,18 +641,19 @@ export default function App() {
           </div>
         </section>
 
-        {/* 대표작: 세 가지를 먼저 보여 줌 */}
+        {/* 대표작: 네 가지를 먼저 보여 줌 */}
         <section className="works" id="works">
           <div className="worksHead reveal">
             <p className="secLabel">대표작</p>
-            <h2>저를 가장 잘 보여 주는 세 가지 작업</h2>
-            <p>인사 제도를 설계한 일, 팀을 이끌어 결과를 낸 일, 사람의 성장을 곁에서 도운 일을 하나씩 골랐습니다. 나머지 활동은 아래 ‘전체 활동’에 모두 모았습니다.</p>
+            <h2>저를 가장 잘 보여 주는 네 가지 작업</h2>
+            <p>인사 제도를 설계한 일, 팀을 이끌어 결과를 낸 일, 사람의 성장을 곁에서 도운 일, 현장의 불편을 서비스로 풀어 상을 받은 일을 하나씩 골랐습니다. 나머지 활동은 아래 ‘전체 활동’에 모두 모았습니다.</p>
           </div>
           <ol className="worksIndex">
             {[
               ["#work-1", "사회적기업 경진대회 ‘그린 하우스’", "팀장 · 자립준비청년 인사 제도 설계 · 본선 진출"],
               ["#work-2", "고용노동부 미래내일 일경험", "5조 조장 · 헤어 매장 CRM 기획과 시연 영상"],
-              ["#work-3", "SMILEAGE 포트폴리오와 멘토링", "대상 수상 → 장기 멘토 · 해마다 후배 10~14명 상담"]
+              ["#work-3", "SMILEAGE 포트폴리오와 멘토링", "대상 수상 → 장기 멘토 · 해마다 후배 10~14명 상담"],
+              ["#work-4", "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", "팀장 · 교통사고 처리 정보를 한 화면에 · 대상"]
             ].map(([href, t, x], i) => (
               <li key={href} className="reveal" style={d(i)}>
                 <a href={href}>
@@ -843,6 +844,75 @@ export default function App() {
                 </button>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* 대표작 04: 메이커톤 */}
+        <section className="block work" id="work-4">
+          <SectionHead
+            label="대표작 04 · 메이커톤"
+            title="흩어진 사고 정보를 한 화면에 모으는 서비스로, 팀장으로서 대상을 받았습니다"
+            text="2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤 · 2026.12.4 ~ 5 · 3인 팀 ‘변수’ 팀장 · 대상"
+          />
+          <div className="maker">
+            <aside className="makerStats reveal">
+              <p className="kind">먼저 확인한 문제 · 설문 119명, 인터뷰 2명</p>
+              <ol>
+                {[
+                  ["52%", "같은 사고 내용을 세 번 넘게 다시 설명했습니다"],
+                  ["48%", "지금 처리가 어디까지 됐는지 몰랐습니다"],
+                  ["41%", "누가 담당자인지 헷갈렸습니다"]
+                ].map(([n, t]) => (
+                  <li key={n}>
+                    <strong>{n}</strong>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ol>
+              <small>교통사고 경험 응답자 46명 기준 · 2026.12.2 집계</small>
+            </aside>
+
+            <div className="makerText reveal" style={d(1)}>
+              <p className="kind">AI 교통사고 관리 플랫폼 ‘사고뭉치’</p>
+              <h3>사고 당사자와 보험사가 같은 기록을 보면, 같은 설명을 되풀이하지 않아도 됩니다</h3>
+              <p>
+                교통사고 한 건은 경찰, 양쪽 보험사, 병원, 공업사를 거치며 길면 한 달 넘게 이어집니다. 팀원이 실제로
+                겪은 사고에서 출발해, 당사자는 문자 링크로 진행 상황을 보고 보험사는 담당자가 바뀔 때 인계 카드로 앞
+                내용을 넘기는 서비스를 기획하고 시연했습니다. AI는 정리와 안내만 맡고, 과실과 금액은 사람이 판단하도록
+                선을 그었습니다.
+              </p>
+              <ul className="makerShift" aria-label="달라지는 점">
+                {[
+                  ["담당자가 바뀔 때마다 사고 경위를 처음부터 다시 설명", "인계 카드로 앞 담당자의 약속과 기록이 그대로 넘어감"],
+                  ["지금 몇 단계인지, 누가 담당인지 전화로 물어봄", "문자 링크 하나로 단계·담당자·할 일과 기한을 확인"]
+                ].map(([b, a]) => (
+                  <li key={b}>
+                    <span className="before">{b}</span>
+                    <Arrow />
+                    <span className="after">{a}</span>
+                  </li>
+                ))}
+              </ul>
+              <dl className="projectFacts">
+                <div><dt>내 역할</dt><dd><b>팀장</b> · 발표 대본 작성 (9분 30초, 장별 시간 배분과 시연 설명)</dd></div>
+                <div><dt>산출물</dt><dd>문제정의서 · AI 서비스 설계도 · 최종 통합 기획안 · 설문·인터뷰 결과 · 발표자료 · 시연 영상</dd></div>
+              </dl>
+              <p className="caseLink">
+                <span>HR 연결</span>
+                담당자가 바뀌어도 앞사람의 약속과 맥락이 끊기지 않게 하는 일은, 인사 업무의 인수인계를 설계하는 일과 같습니다.
+              </p>
+              <More id="makerthon" label="발표자료와 기획안 보기" />
+            </div>
+
+            <figure className="makerVideo reveal">
+              <video controls preload="none" playsInline poster="/makerthon-demo-poster.jpg">
+                <source src="/makerthon-demo.mp4" type="video/mp4" />
+              </video>
+              <figcaption>
+                <strong>앱 시연 영상 · 1분 30초 · 소리 없음</strong>
+                <span>고객 접수, 두 보험사의 수신, 진행 상황 반영, 담당자 변경 때 인계 카드까지 실제로 만든 화면으로 보여 줍니다. 고객 정보는 모두 가상입니다.</span>
+              </figcaption>
+            </figure>
           </div>
         </section>
 

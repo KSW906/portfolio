@@ -622,3 +622,37 @@ html.sheetOpen { overflow: hidden; }
   .archSide { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; text-align: left; }
   .mentorSteps strong span { display: block; margin: 2px 0 0; }
 }
+
+/* 대표작 04: 메이커톤 — 어두운 수치 패널 + 전후 비교 */
+.maker { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 56px; align-items: start; }
+.makerStats { padding: 34px; border-radius: 30px; background: var(--dark); color: #eef1ef; box-shadow: var(--shadow); }
+.makerStats .kind { color: #a9c9c1; }
+.makerStats ol { list-style: none; margin: 26px 0 0; padding: 0; }
+.makerStats li { display: grid; grid-template-columns: 104px 1fr; gap: 16px; align-items: baseline; padding: 20px 0; border-top: 1px solid rgba(238, 241, 239, 0.12); }
+.makerStats strong { font-size: 44px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.makerStats span { font-size: 15px; color: rgba(238, 241, 239, 0.8); }
+.makerStats small { display: block; padding-top: 16px; border-top: 1px solid rgba(238, 241, 239, 0.12); font-size: 13px; color: rgba(238, 241, 239, 0.55); }
+.makerText h3 { margin: 10px 0 14px; font-size: 26px; line-height: 1.4; letter-spacing: -0.02em; }
+.makerText > p { margin: 0; color: var(--ink-2); }
+.makerShift { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 10px; }
+.makerShift li { display: grid; grid-template-columns: 1fr 18px 1fr; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 18px; background: var(--surface); box-shadow: inset 0 0 0 1px rgba(29, 28, 26, 0.06); font-size: 15px; line-height: 1.5; }
+.makerShift .before { color: var(--muted); }
+.makerShift .after { color: var(--ink); font-weight: 600; }
+.makerShift svg { color: var(--accent); }
+.makerVideo { grid-column: 1 / -1; margin: 8px 0 0; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; align-items: end; padding-top: 32px; border-top: 1px solid var(--line); }
+.makerVideo video { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 20px; background: var(--dark); box-shadow: var(--shadow); }
+.makerVideo figcaption { display: flex; flex-direction: column; gap: 8px; padding-bottom: 6px; }
+.makerVideo strong { font-size: 17px; }
+.makerVideo span { font-size: 15px; color: var(--muted); }
+@media (max-width: 1024px) {
+  .maker { grid-template-columns: 1fr; gap: 32px; }
+  .makerVideo { grid-template-columns: 1fr; gap: 16px; }
+}
+@media (max-width: 720px) {
+  .makerStats { padding: 26px 22px; border-radius: 24px; }
+  .makerStats li { grid-template-columns: 84px 1fr; }
+  .makerStats strong { font-size: 34px; }
+  .makerText h3 { font-size: 22px; }
+  .makerShift li { grid-template-columns: 1fr; gap: 6px; }
+  .makerShift svg { transform: rotate(90deg); }
+}
