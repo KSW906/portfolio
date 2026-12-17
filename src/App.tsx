@@ -255,6 +255,7 @@ const acts: Act[] = [
   ...ylc.map((y, i): Act => ({ cat: "대외활동 · 연수", at: `2026.${["09", "09", "10", "10", "11"][i]}`, when: y.when, title: y.name, role: y.team, topic: y.topic, text: y.mine, detail: y.id })),
   { cat: "대외활동 · 연수", at: "2026.07", when: "2026.7 · 3주", title: "FLY TRACK 1 캐나다 캘거리 연수", role: "Mount Royal University 여름 영어 프로그램", text: "매시간 다른 국적의 학생들과 조를 짜 토론하고 발표했고, 결과보고서에 현지 적응 오리엔테이션 보강을 건의했습니다.", detail: "canada" },
 
+  { cat: "공모전 · 수상", at: "2026.12", when: "2026.12.4 ~ 5", title: "AI 문제해결 서비스 메이커톤 ‘사고뭉치’", role: "팀 ‘변수’ 팀장 · 3인", text: "교통사고 당사자와 보험사가 같은 사고 기록을 보는 AI 사고 관리 플랫폼을 기획하고 시연했습니다.", result: "대상", detail: "makerthon" },
   { cat: "공모전 · 수상", at: "2026.10", when: "2026", title: "SMILEAGE 외국어 포트폴리오 ‘HUMAN LINK’", role: "개인", text: "3년의 외국어 경험을 HRD 진로와 하나의 이야기로 엮었습니다.", result: "동상", detail: "humanlink", flag: "#work-3" },
   { cat: "공모전 · 수상", at: "2026.09", when: "2026", title: "CLEVER:ON 교수·학습 우수사례 공모전", role: "수기분야", text: "PetMart 웹 서비스를 만들며 익힌 THINK → ASK → CHECK → REBUILD 학습법을 수기로 정리했습니다.", result: "장려상 · 혁신원장상", detail: "cleveron" },
   { cat: "공모전 · 수상", at: "2025.10", when: "2025.10", title: "도전! 선문 독서왕 서평쓰기 대회", role: "서평쓰기", text: "", result: "장려상" },
@@ -265,6 +266,7 @@ const acts: Act[] = [
 const sortedActs = [...acts].sort((x, y) => (x.at < y.at ? 1 : -1));
 
 const awardDetail: Record<string, string> = {
+  "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤": "makerthon",
   "2026 SMILEAGE 외국어 포트폴리오 경진대회 (HUMAN LINK)": "humanlink",
   "2026 CLEVER:ON 교수·학습 우수사례 공모전 수기분야": "cleveron",
   "제2회 SMILEAGE 외국어 포트폴리오 경진대회": "smileage",
@@ -274,6 +276,7 @@ const awardDetail: Record<string, string> = {
 const courseDetail: Record<string, string> = { "원가회계 (2026-1)": "cost" };
 
 const awards = [
+  ["2026.12", "대상", "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤"],
   ["2026", "동상", "2026 SMILEAGE 외국어 포트폴리오 경진대회 (HUMAN LINK)"],
   ["2026", "장려상 · 혁신원장상", "2026 CLEVER:ON 교수·학습 우수사례 공모전 수기분야"],
   ["2025.10.29", "장려상", "도전! 선문 독서왕 서평쓰기 대회"],

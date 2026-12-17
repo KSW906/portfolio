@@ -18,6 +18,35 @@ const doc = (id: string) => `/docs/${id}.pdf`;
 const pages = (id: string, nums: number[]) => nums.map((n) => `/docs/${id}-${String(n).padStart(2, "0")}.jpg`);
 
 export const details: Record<string, Detail> = {
+  makerthon: {
+    kicker: "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤 · 대상",
+    title: "AI 교통사고 관리 플랫폼 ‘사고뭉치’",
+    summary:
+      "2026.12.04~12.05 메이커톤(주최 교육부·한국연구재단, 주관 글로벌 공생 HUSS사업단)에 팀 ‘변수’의 팀장으로 참가했습니다. 교통사고 당사자가 지금 몇 단계인지, 누가 담당인지 모른 채 담당자가 바뀔 때마다 같은 설명을 되풀이하는 문제를 정의하고, 사고 당사자와 보험사가 같은 사고 기록을 보는 플랫폼을 기획해 시연했습니다.",
+    role: [
+      "팀장: 3인 팀 ‘변수’를 이끌어 대상 수상",
+      "발표 대본 작성: 9분 30초 분량으로 장별 시간을 나누고 시연 영상 설명을 정리"
+    ],
+    points: [
+      { head: "문제 확인", text: "설문 119명과 인터뷰 2명으로 확인했습니다. 사고 경험자 46명 중 52%가 같은 내용을 세 번 넘게 설명했고, 48%가 진행 상황을 몰랐습니다." },
+      { head: "해결 방향", text: "고객은 앱 설치 없이 문자 링크로 진행판을 보고, 보험사는 담당자가 바뀔 때 인계 카드로 앞 내용을 넘깁니다. AI는 정리와 안내만 맡고 과실과 금액은 판단하지 않도록 설계했습니다." },
+      { head: "결과", text: "2026 지속가능한 지역·사회를 위한 AI 문제해결 서비스 메이커톤 대상" }
+    ],
+    gallery: pages("maker-deck", [2, 6, 7, 9, 13, 14]),
+    video: { src: "/makerthon-demo.mp4", poster: "/makerthon-demo-poster.jpg" },
+    files: [
+      { label: "최종 발표자료", href: doc("maker-deck"), note: "팀원 이름만 가렸습니다" },
+      { label: "발표 대본", href: doc("maker-script") },
+      { label: "문제정의서", href: doc("maker-problem") },
+      { label: "AI 서비스 설계도", href: doc("maker-blueprint") },
+      { label: "최종 통합 기획안", href: doc("maker-plan") },
+      { label: "설문조사 중간 결과", href: doc("maker-survey") },
+      { label: "사용자 인터뷰 회의록", href: doc("maker-interview") },
+      { label: "교통사고 피해자 자료조사", href: doc("maker-research") },
+      { label: "보험사 B2B 리서치", href: doc("maker-b2b") }
+    ]
+  },
+
   greenhouse: {
     kicker: "조직이론 팀 프로젝트 · 사회적기업 경진대회 본선 진출",
     title: "브라더스키퍼 지속가능성 향상 방안",
